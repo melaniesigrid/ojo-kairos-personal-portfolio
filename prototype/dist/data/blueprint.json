@@ -1,0 +1,18 @@
+{
+  "version": "0.1.31",
+  "entryPage": "home",
+  "snapshots": [
+    {
+      "page": "home",
+      "snapshots": [
+        {
+          "id": "home-default",
+          "name": "Default portfolio",
+          "purpose": "Original landing page with all sections and work items",
+          "priority": "p0",
+          "state": {}
+        }
+      ]
+    }
+  ]
+}
