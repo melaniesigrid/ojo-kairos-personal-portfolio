@@ -8987,7 +8987,7 @@ function About() {
                                 className: "thing",
                                 type: "button",
                                 "data-name": "a curious cat",
-                                "data-note": "reminds Momo to stay curious and find a little wonder.",
+                                "data-note": "reminds Melanie to stay curious and find a little wonder.",
                                 children: [
                                     /*#__PURE__*/ jsxDEV("canvas", {
                                         "aria-hidden": "true"
