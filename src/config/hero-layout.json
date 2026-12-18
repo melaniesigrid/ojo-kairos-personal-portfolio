@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "viewport": {
+    "width": 1512,
+    "height": 806,
+    "mode": "landscape"
+  },
+  "words": [
+    {
+      "id": "name",
+      "text": "MELANIE'S",
+      "fontSizePx": 200,
+      "letterSpacing": "-3.6px",
+      "letterSpacingEm": -0.018,
+      "xPct": 33.57,
+      "yPct": 40.12,
+      "xPx": 507.58,
+      "yPx": 323.37
+    },
+    {
+      "id": "title",
+      "text": "Portfolio",
+      "fontSizePx": 233,
+      "letterSpacing": "-4.194px",
+      "letterSpacingEm": -0.018,
+      "xPct": 70.54,
+      "yPct": 66.77,
+      "xPx": 1066.56,
+      "yPx": 538.17
+    }
+  ]
+}
