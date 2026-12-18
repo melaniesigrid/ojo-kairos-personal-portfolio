@@ -68,7 +68,7 @@ export default function About() {
       {"\n\n       \n      "}
       <div className={"things"}>
         {"\n        "}
-        <button className={"thing"} type={"button"} data-name={"a curious cat"} data-note={"reminds Momo to stay curious and find a little wonder."}>
+        <button className={"thing"} type={"button"} data-name={"a curious cat"} data-note={"reminds Melanie to stay curious and find a little wonder."}>
           <canvas aria-hidden={"true"}></canvas>
           <img src={catBlue} alt={"Blue cat silhouette"} />
         </button>
